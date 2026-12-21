@@ -1,0 +1,10 @@
+name: ara3336
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Circles Pattern Finder — spots the pattern in circles from three values and predicts a later term (ARA 3336, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3336:
+    main: src/main.cr
